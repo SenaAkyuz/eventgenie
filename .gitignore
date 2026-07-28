@@ -1,0 +1,29 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Local configuration and secrets
+appsettings.Local.json
+appsettings.*.local.json
+.env
+.env.*
+!.env.example
+secrets.json
+
+## IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+## Logs and local databases
+*.log
+*.db
+*.db-shm
+*.db-wal
+
